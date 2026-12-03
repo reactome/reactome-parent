@@ -10,7 +10,7 @@
 
     <groupId>org.reactome.maven</groupId>
     <artifactId>reactome-bom</artifactId>
-    <version>1.0.7</version>
+    <version>1.0.8</version>
     <packaging>pom</packaging>
 
     <name>Reactome BOM</name>
@@ -70,6 +70,7 @@
 
     <properties>
         <reactome.reactome-base.version>2.0.0</reactome.reactome-base.version>
+        <reactome.graph-core.version>3.0.0</reactome.graph-core.version>
     </properties>
 
     <dependencyManagement>
@@ -78,6 +79,11 @@
                 <groupId>org.reactome.base</groupId>
                 <artifactId>reactome-base</artifactId>
                 <version>${reactome.reactome-base.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.reactome.server.graph</groupId>
+                <artifactId>graph-core</artifactId>
+                <version>${reactome.graph-core.version}</version>
             </dependency>
         </dependencies>
     </dependencyManagement>

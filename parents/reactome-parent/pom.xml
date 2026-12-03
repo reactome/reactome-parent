@@ -10,7 +10,7 @@
 
     <groupId>org.reactome.maven</groupId>
     <artifactId>reactome-parent</artifactId>
-    <version>1.0.8</version>
+    <version>1.0.9</version>
     <packaging>pom</packaging>
 
     <name>Reactome Parent</name>
@@ -75,7 +75,7 @@
         <java.version>11</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <reactome.reactome-bom.version>1.0.7</reactome.reactome-bom.version>
+        <reactome.reactome-bom.version>1.0.8</reactome.reactome-bom.version>
 
         <!-- Strict by default: a compiler or javadoc warning fails the build. A child that
              cannot be clean yet sets this to false in its own properties (or -Dreactome.strict=false),
