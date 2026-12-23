@@ -182,7 +182,7 @@
 
         <!--graph importer-->
         <neo4j.version>4.3.2</neo4j.version>
-        <json.version>20220320</json.version>
+        <json.version>20261213</json.version>
 
         <!--diagram converter-->
         <javax.activation.version>1.2.0</javax.activation.version>
