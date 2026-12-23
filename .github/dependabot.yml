@@ -25,6 +25,9 @@ updates:
       # A new formatter version reformats code: every library then needs a formatting
       # commit, so it is moved by hand.
       - dependency-name: com.palantir.javaformat:*
+      # Batik and FOP draw the analysis PDF report: they move only together with a
+      # comparison of the reports they make, never in a grouped update.
+      - dependency-name: org.apache.xmlgraphics:*
   - package-ecosystem: github-actions
     directory: /
     schedule:
